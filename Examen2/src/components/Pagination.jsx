@@ -28,7 +28,7 @@ const Pagination = ({ data }) => {
     <div>
       <div className="cards-grid">
         {currentItems.map((country, index) => (
-          <CountryCard key={index} country={country} />
+         <CountryCard key={country.name.common} country={country} />
         ))}
       </div>
       <div style={{ marginTop: '30px', textAlign: 'center', paddingBottom: '30px' }}>
